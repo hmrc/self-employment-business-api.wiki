@@ -1,3 +1,2 @@
-## 21 June 2021
-**🔧 Adjusted Documentation for Endpoints**
-  * Adjusted formatting for the **businessId** field description
+### 22 June 2021
+Changelog has been moved [here](https://github.com/hmrc/income-tax-mtd-changelog/wiki)
